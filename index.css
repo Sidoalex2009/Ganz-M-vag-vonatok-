@@ -1,0 +1,22 @@
+.menu {
+    background-color: #333;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.menu a:hover {
+    color: red; 
+}
+
+.menu a.active {
+    border-bottom: 2px solid red; 
+}

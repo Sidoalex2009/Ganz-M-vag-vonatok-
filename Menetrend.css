@@ -1,0 +1,189 @@
+:root {
+            --mav-blue: #0065cc;
+            --mav-yellow: #ffcc00;
+            --light-gray: #f4f4f4;
+            --hu-red: #ff0000;
+            --Rj-darkred: #490909;
+            --zssk-red: #e30613;
+            --PKP-red: #d80000;
+        }
+
+        
+.bg-pkpc {
+    background-color: var(--PKP-red);
+    color:#d80000; 
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.bg-hu {
+    background-color: var(--mav-blue);
+    color:#0065cc;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.bg-RJ { background-color: var(--Rj-darkred ); 
+    color: #490909 ; 
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;   
+}
+
+tbody::before {
+    display: none; 
+}
+
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-gray);
+            color: #333;
+            background-image: url("hatter.jpg") !important;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            background-color: #0065cc;
+            min-height: 100vh;
+        }
+
+    
+        header {
+            background-color: var(--mav-blue);
+            color: white;
+            padding: 10px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid var(--mav-yellow);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        .main-container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            background: rgba(255, 255, 255, 0.9) !important;
+            border-radius: 8px;
+        }
+
+        h1 {
+            color: var(--mav-blue);
+            border-left: 5px solid var(--mav-yellow);
+            padding-left: 15px;
+            font-size: 24px;
+        }
+
+       
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th {
+            background-color: var(--mav-blue);
+            color: white;
+            text-align: left;
+            padding: 12px;
+        }
+
+        td {
+            padding: 15px 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        tr:hover {
+            background-color: #f9f9f9;
+        }
+
+       
+        .badge {
+            padding: 5px 10px;
+            border-radius: 3px;
+            color: white;
+            font-weight: bold;
+            font-size: 12px;
+            display: inline-block;
+        }
+
+        .bg-RJ { background-color: var(--Rj-#490909 ); }
+        .bg-zssk { background-color: var(--zssk-red); }
+        .bg-db { background-color: var(--db-red); }
+        .bg-lugansk { background-color: #444; }
+
+        .status-ok { color: green; font-weight: bold; }
+        .delay { color: var(--db-red); font-weight: bold; }
+
+
+tbody::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: hsla(0, 0%, 100%, 0.85); 
+    z-index: -1;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+th, td {
+    border: 1px solid #000000;
+    padding: 12px;
+    text-align: center;
+}
+
+thead th {
+    color: hsl(0, 0%, 0%);
+}
+
+img {
+    max-width: 95px;
+    height: auto;
+    width: auto;
+    tbody::before {
+    content: "";  
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: hsla(0, 0%, 100%, 0.85); 
+    z-index: -1;
+   } 
+}
+
+thead  {
+    background-color: var(--mav-blue);
+    color: white;
+} 
+
+.bg-pkpc, .bg-hu, .bg-RJ, .bg-zssk {
+    color: white !important; /* Legyen fehér a szöveg! */
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: inline-block;
+}
